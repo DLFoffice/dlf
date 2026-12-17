@@ -8,7 +8,7 @@
    ===================================================================== */
 window.SUPABASE_CONFIG = {
   url: "",
-  anonKey: "",
+  anonKey: "avhqhnflutrqojzwwoik",
   table: "site_content",   // ตารางเก็บเนื้อหาเว็บ
   rowId: "main",           // แถวที่ใช้เก็บข้อมูล
   bucket: "media"          // Storage bucket สำหรับรูปภาพและไฟล์
